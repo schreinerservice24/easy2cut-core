@@ -2,7 +2,7 @@
 
 Cutting optimization and nesting for panel materials (particle board, MDF, plywood, solid wood panels), written in C# for .NET.
 These two libraries are the calculation engine of **easy2cut**, a cutting optimization application for cabinet makers by
-schreinerservice24. The application itself is not part of this repository.
+[schreinerservice24](https://www.schreinerservice24.de). The application itself is not part of this repository.
 
 | Package | What it does |
 |---|---|
@@ -141,9 +141,9 @@ Licensed under the **GNU Affero General Public License v3.0 only** (`AGPL-3.0-on
 use, change and distribute the code, but software that contains it – including software offered over a network – must be published
 under the same license, with its complete source code.
 
-If you want to use the libraries in closed-source software, a commercial license is available on request from schreinerservice24.
+If you want to use the libraries in closed-source software, a commercial license is available on request from [schreinerservice24](https://www.schreinerservice24.de).
 
 ## Contributing
 
-Bug reports and suggestions are welcome as issues. Because the code is also offered under a commercial license, pull requests can
-only be accepted with a contributor license agreement that grants schreinerservice24 the rights to your contribution.
+Bug reports and suggestions are welcome as issues. Pull requests are not accepted: the code is also offered under a commercial
+license, so all changes are made by schreinerservice24.
