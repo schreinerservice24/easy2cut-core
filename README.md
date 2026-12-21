@@ -137,7 +137,7 @@ dotnet test -c Release
 
 Copyright © schreinerservice24.
 
-Licensed under the **GNU Affero General Public License v3.0 only** (`AGPL-3.0-only`), see [LICENSE](LICENSE). In short: you may
+Licensed under the **GNU Affero General Public License v3.0 only** (`AGPL-3.0-only`), see [LICENSE.txt](LICENSE.txt). In short: you may
 use, change and distribute the code, but software that contains it – including software offered over a network – must be published
 under the same license, with its complete source code.
 
