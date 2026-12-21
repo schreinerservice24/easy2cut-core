@@ -1,0 +1,63 @@
+# Build and test on every push to master.
+# A tag v<version> (e.g. v0.2.0) additionally publishes both packages to nuget.org:
+#   1. raise <Version> in Directory.Build.props, commit, push
+#   2. git tag v0.2.0 && git push --tags
+# The tag must match <Version>, otherwise nothing is published.
+#
+# Publishing uses nuget.org Trusted Publishing (no stored API key): on nuget.org a trusted publishing policy for this repository and
+# the workflow file publish.yml is required, and the repository variable NUGET_USER holds the nuget.org user name (profile name).
+
+name: build and publish
+
+on:
+  push:
+    branches: [master]
+    tags: ['v*']
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      id-token: write   # Trusted Publishing: GitHub issues a short-lived token that nuget.org exchanges for a temporary API key
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: '10.0.x'
+
+      - name: Test
+        run: dotnet test easy2cut-core.sln -c Release
+
+      - name: Check tag against version
+        if: startsWith(github.ref, 'refs/tags/v')
+        run: |
+          version=$(dotnet msbuild src/easy2cut.Core -getProperty:Version)
+          if [ "v$version" != "$GITHUB_REF_NAME" ]; then
+            echo "::error::Tag $GITHUB_REF_NAME does not match <Version>$version</Version> in Directory.Build.props"
+            exit 1
+          fi
+
+      - name: Pack
+        if: startsWith(github.ref, 'refs/tags/v')
+        run: dotnet pack easy2cut-core.sln -c Release --no-build -o out
+
+      - name: Log in to nuget.org
+        if: startsWith(github.ref, 'refs/tags/v')
+        id: login
+        uses: NuGet/login@v1
+        with:
+          user: ${{ vars.NUGET_USER }}
+
+      - name: Push to nuget.org
+        if: startsWith(github.ref, 'refs/tags/v')
+        run: dotnet nuget push "out/*.nupkg" --api-key "${{ steps.login.outputs.NUGET_API_KEY }}" --source https://api.nuget.org/v3/index.json
+
+      - name: Keep packages
+        if: startsWith(github.ref, 'refs/tags/v')
+        uses: actions/upload-artifact@v4
+        with:
+          name: packages
+          path: out/
