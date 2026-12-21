@@ -1,0 +1,33 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <!-- netstandard2.0 like easy2cut.Core: usable from .NET Framework 4.6.1+ and any current .NET -->
+    <TargetFramework>netstandard2.0</TargetFramework>
+    <RootNamespace>easy2cut.Nesting</RootNamespace>
+    <AssemblyName>easy2cut.Nesting</AssemblyName>
+    <GenerateDocumentationFile>true</GenerateDocumentationFile>
+    <NoWarn>$(NoWarn);CS1591</NoWarn>
+
+    <PackageId>easy2cut.Nesting</PackageId>
+    <Description>Nesting for CNC routing on panels: rectangular nesting without through cuts and true-shape nesting of free contours (arcs, cutouts, parts inside cutouts), with tool gap, edge margin, rotation steps, grain direction and rectangular remnants. Includes a DXF contour reader. No dependencies besides easy2cut.Core.</Description>
+  </PropertyGroup>
+
+  <!-- User-facing messages: English in Messages.resx, German in Messages.de.resx (same setup as easy2cut.Core) -->
+  <ItemGroup>
+    <EmbeddedResource Update="Resources\Messages.resx">
+      <StronglyTypedLanguage>CSharp</StronglyTypedLanguage>
+      <StronglyTypedNamespace>easy2cut.Nesting.Resources</StronglyTypedNamespace>
+      <StronglyTypedClassName>Messages</StronglyTypedClassName>
+      <StronglyTypedFileName>$(IntermediateOutputPath)Messages.Designer.cs</StronglyTypedFileName>
+    </EmbeddedResource>
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\easy2cut.Core\easy2cut.Core.csproj" />
+    <None Include="..\..\README.md" Pack="true" PackagePath="\" Visible="false" />
+    <InternalsVisibleTo Include="easy2cut.Core.Tests" />
+    <!-- Internal tests of the easy2cut application (separate, non-public repository) -->
+    <InternalsVisibleTo Include="easy2cut.Tests" />
+  </ItemGroup>
+
+</Project>

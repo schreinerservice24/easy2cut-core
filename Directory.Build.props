@@ -1,0 +1,31 @@
+<Project>
+  <!--
+    Shared by all projects in this repository.
+    Version: the only place. It becomes file and product version of the assemblies and the version of both NuGet packages.
+    Independent of the version of the easy2cut application.
+  -->
+  <PropertyGroup>
+    <Version>0.1.0</Version>
+    <LangVersion>latest</LangVersion>
+    <Nullable>disable</Nullable>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+
+  <!-- Package metadata (only used by the packable libraries) -->
+  <PropertyGroup>
+    <Authors>schreinerservice24</Authors>
+    <Company>schreinerservice24</Company>
+    <Product>easy2cut</Product>
+    <Copyright>Copyright © schreinerservice24</Copyright>
+    <PackageLicenseExpression>AGPL-3.0-only</PackageLicenseExpression>
+    <PackageProjectUrl>https://github.com/schreinerservice24/easy2cut-core</PackageProjectUrl>
+    <RepositoryUrl>https://github.com/schreinerservice24/easy2cut-core.git</RepositoryUrl>
+    <RepositoryType>git</RepositoryType>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+    <PackageTags>cutting optimization;cut list;panel;sheet;guillotine;nesting;woodworking;bin packing</PackageTags>
+    <PublishRepositoryUrl>true</PublishRepositoryUrl>
+    <IncludeSymbols>true</IncludeSymbols>
+    <SymbolPackageFormat>snupkg</SymbolPackageFormat>
+    <ContinuousIntegrationBuild Condition="'$(CI)' == 'true'">true</ContinuousIntegrationBuild>
+  </PropertyGroup>
+</Project>

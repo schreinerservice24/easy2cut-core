@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="ContourOuterDegenerate" xml:space="preserve"><value>Außenkontur ist entartet.</value></data>
+  <data name="ContourOuterSelfIntersecting" xml:space="preserve"><value>Außenkontur überschneidet sich selbst.</value></data>
+  <data name="ContourHoleInvalid" xml:space="preserve"><value>Ausschnitt {0} ist entartet oder überschneidet sich selbst.</value></data>
+  <data name="ContourHoleOutsideOuter" xml:space="preserve"><value>Ausschnitt {0} liegt nicht vollständig innerhalb der Außenkontur.</value></data>
+  <data name="DxfUnitNotMillimeters" xml:space="preserve"><value>Einheit ist nicht Millimeter ($INSUNITS = {0}).</value></data>
+  <data name="DxfOnlyClosedPolylines" xml:space="preserve"><value>Layer {0}: nur geschlossene Polylinien erlaubt, gefunden {1}.</value></data>
+  <data name="DxfDrillingInvalid" xml:space="preserve"><value>Layer {0}: Tiefe ungültig oder kein Kreis ({1}).</value></data>
+  <data name="DxfPocketInvalid" xml:space="preserve"><value>Layer {0}: Tiefe ungültig oder keine geschlossene Polylinie ({1}).</value></data>
+  <data name="DxfGrooveInvalid" xml:space="preserve"><value>Layer {0}: Tiefe/Breite ungültig oder keine Linie ({1}).</value></data>
+  <data name="DxfOuterContourCount" xml:space="preserve"><value>Layer AUSSEN: genau eine Kontur erwartet, gefunden {0}.</value></data>
+  <data name="NestLimitRequired" xml:space="preserve"><value>Rechenzeit oder Anzahl Varianten muss begrenzt sein.</value></data>
+  <data name="NestNoPartsWithQuantity" xml:space="preserve"><value>Keine Teile mit Stückzahl über 0 angegeben.</value></data>
+  <data name="NestNoParts" xml:space="preserve"><value>Keine Teile angegeben.</value></data>
+  <data name="NestPartWithoutOuterContour" xml:space="preserve"><value>„{0}“ hat keine Außenkontur.</value></data>
+  <data name="NestPartWithoutValidContour" xml:space="preserve"><value>„{0}“ hat keine gültige Kontur.</value></data>
+  <data name="DecompositionHoleNotBridged" xml:space="preserve"><value>Ausschnitt lässt sich nicht anbinden.</value></data>
+</root>

@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="KerfNegative" xml:space="preserve"><value>Kerf width must not be negative.</value></data>
+  <data name="StagesBelowOne" xml:space="preserve"><value>Number of stages must be at least 1.</value></data>
+  <data name="PartSizeNotPositive" xml:space="preserve"><value>Part {0}: length and width must be greater than 0.</value></data>
+  <data name="SheetSizeNotPositive" xml:space="preserve"><value>Sheet {0}: length and width must be greater than 0.</value></data>
+  <data name="BlockPathInvalidSteps" xml:space="preserve"><value>A slot consists of at least one number, each starting at 1.</value></data>
+  <data name="BlockPathInvalidText" xml:space="preserve"><value>'{0}' is not a valid slot (e.g. 1, 2 or 1.2).</value></data>
+  <data name="BlockHasNoParts" xml:space="preserve"><value>The block contains no parts.</value></data>
+  <data name="BlockAllowanceNegative" xml:space="preserve"><value>The allowance must not be negative.</value></data>
+  <data name="BlockSlotWithoutPart" xml:space="preserve"><value>A slot has no part.</value></data>
+  <data name="BlockPartWithoutSlot" xml:space="preserve"><value>Part {0} has no slot.</value></data>
+  <data name="BlockQuantityMismatch" xml:space="preserve"><value>All parts of the block need the same quantity (greater than 0).</value></data>
+  <data name="BlockSlotDuplicate" xml:space="preserve"><value>Slot {0} is occupied twice.</value></data>
+  <data name="BlockSlotPartAndArea" xml:space="preserve"><value>Slot {0} is both a part and an area ({1} is occupied as well).</value></data>
+  <data name="BlockLocationMaster" xml:space="preserve"><value>In the master</value></data>
+  <data name="BlockLocationArea" xml:space="preserve"><value>In area {0}</value></data>
+  <data name="BlockWasteStripTooNarrow" xml:space="preserve"><value>{0}: waste strip of {1:0.##} mm is narrower than the minimum waste width.</value></data>
+  <data name="BlockRecutTooNarrow" xml:space="preserve"><value>Slot {0}: recut of {1:0.##} mm (including saw blade) is too narrow for the saw.</value></data>
+  <data name="ContourUnknownLine" xml:space="preserve"><value>Contour: unknown line '{0}'.</value></data>
+  <data name="ContourOuterMissing" xml:space="preserve"><value>Contour: outer contour missing.</value></data>
+  <data name="ContourWrongValueCount" xml:space="preserve"><value>Contour: wrong number of values.</value></data>
+  <data name="ContourWrongPointCount" xml:space="preserve"><value>Contour: wrong number of points.</value></data>
+  <data name="ValidationSheetPrefix" xml:space="preserve"><value>Sheet {0}#{1}: {2}</value></data>
+  <data name="ValidationPartCountMismatch" xml:space="preserve"><value>Part {0}: {1} placed/unplaced instead of {2}.</value></data>
+  <data name="ValidationSheetNotMaster" xml:space="preserve"><value>Sheet {0} x {1} is not the master {2} x {3}.</value></data>
+  <data name="ValidationBlockPartCount" xml:space="preserve"><value>Slot {0}: part appears {1} times in the recut plan.</value></data>
+  <data name="ValidationBlockPartRotated" xml:space="preserve"><value>{0}: rotated in the recut plan.</value></data>
+  <data name="ValidationPartOutsideNetArea" xml:space="preserve"><value>{0} does not lie completely within the net area {1}.</value></data>
+  <data name="ValidationPartSizeMismatch" xml:space="preserve"><value>{0}: dimensions do not match the part ({1} x {2}).</value></data>
+  <data name="ValidationPartRotatedNotAllowed" xml:space="preserve"><value>{0}: rotated although rotation is not allowed.</value></data>
+  <data name="ValidationPartCoversDefect" xml:space="preserve"><value>{0} covers a defect.</value></data>
+  <data name="ValidationPartsOverlap" xml:space="preserve"><value>Parts overlap: {0} / {1}</value></data>
+  <data name="ValidationGapBelowKerf" xml:space="preserve"><value>Gap {0:0.##} &lt; kerf between {1} / {2}</value></data>
+  <data name="ValidationCutOutsideSheet" xml:space="preserve"><value>Cut {0} lies outside the sheet.</value></data>
+  <data name="ValidationCutThickerThanBlade" xml:space="preserve"><value>Cut {0} is thicker than the saw blade.</value></data>
+  <data name="ValidationCutTooLong" xml:space="preserve"><value>Cut {0} is {1:0.#} long (max. {2}).</value></data>
+  <data name="ValidationCutThroughPart" xml:space="preserve"><value>Cut {0} cuts through a part {1}.</value></data>
+  <data name="ValidationCutExceedsStages" xml:space="preserve"><value>Cut {0} exceeds the number of stages {1}.</value></data>
+  <data name="ValidationRecutNotAllowed" xml:space="preserve"><value>Recut {0} is not allowed.</value></data>
+  <data name="ValidationOffcutOutsideSheet" xml:space="preserve"><value>{0} lies outside the sheet.</value></data>
+  <data name="ValidationOffcutCoversPart" xml:space="preserve"><value>{0} covers part {1}.</value></data>
+  <data name="ValidationOffcutCoversCut" xml:space="preserve"><value>{0} covers cut {1}.</value></data>
+  <data name="ValidationOffcutBelowMinWaste" xml:space="preserve"><value>{0} is narrower than the minimum waste width {1}.</value></data>
+  <data name="ValidationSideNotCut" xml:space="preserve"><value>{0}: side {1} is not cut free.</value></data>
+  <data name="ValidationNotGuillotine" xml:space="preserve"><value>Parts cannot be separated by through (guillotine) cuts.</value></data>
+  <data name="ValidationStructurePartIndexInvalid" xml:space="preserve"><value>Structure: part index {0} invalid.</value></data>
+  <data name="ValidationStructurePartPositionMismatch" xml:space="preserve"><value>Structure: position of part {0} differs.</value></data>
+  <data name="ValidationStructureOffcutIndexInvalid" xml:space="preserve"><value>Structure: offcut index {0} invalid.</value></data>
+  <data name="ValidationStructureOffcutPositionMismatch" xml:space="preserve"><value>Structure: position of offcut {0} differs.</value></data>
+  <data name="ValidationStructureChildOutsideArea" xml:space="preserve"><value>Structure: {0} does not lie within area {1}.</value></data>
+  <data name="ValidationStructureOrderWrong" xml:space="preserve"><value>Structure: order within area {0} is wrong.</value></data>
+  <data name="ValidationStructurePartCount" xml:space="preserve"><value>Structure: part {0} occurs {1} times.</value></data>
+  <data name="ValidationStructureOffcutCount" xml:space="preserve"><value>Structure: offcut {0} occurs {1} times.</value></data>
+  <data name="SideLeft" xml:space="preserve"><value>left</value></data>
+  <data name="SideRight" xml:space="preserve"><value>right</value></data>
+  <data name="SideBottom" xml:space="preserve"><value>bottom</value></data>
+  <data name="SideTop" xml:space="preserve"><value>top</value></data>
+</root>

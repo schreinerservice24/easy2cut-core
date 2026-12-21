@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="ContourOuterDegenerate" xml:space="preserve"><value>Outer contour is degenerate.</value></data>
+  <data name="ContourOuterSelfIntersecting" xml:space="preserve"><value>Outer contour intersects itself.</value></data>
+  <data name="ContourHoleInvalid" xml:space="preserve"><value>Cutout {0} is degenerate or intersects itself.</value></data>
+  <data name="ContourHoleOutsideOuter" xml:space="preserve"><value>Cutout {0} does not lie entirely inside the outer contour.</value></data>
+  <data name="DxfUnitNotMillimeters" xml:space="preserve"><value>Unit is not millimeters ($INSUNITS = {0}).</value></data>
+  <data name="DxfOnlyClosedPolylines" xml:space="preserve"><value>Layer {0}: only closed polylines are allowed, found {1}.</value></data>
+  <data name="DxfDrillingInvalid" xml:space="preserve"><value>Layer {0}: invalid depth or not a circle ({1}).</value></data>
+  <data name="DxfPocketInvalid" xml:space="preserve"><value>Layer {0}: invalid depth or not a closed polyline ({1}).</value></data>
+  <data name="DxfGrooveInvalid" xml:space="preserve"><value>Layer {0}: invalid depth/width or not a line ({1}).</value></data>
+  <data name="DxfOuterContourCount" xml:space="preserve"><value>Layer AUSSEN: exactly one contour expected, found {0}.</value></data>
+  <data name="NestLimitRequired" xml:space="preserve"><value>Either the time limit or the number of variants must be limited.</value></data>
+  <data name="NestNoPartsWithQuantity" xml:space="preserve"><value>No parts with a quantity greater than 0 were given.</value></data>
+  <data name="NestNoParts" xml:space="preserve"><value>No parts were given.</value></data>
+  <data name="NestPartWithoutOuterContour" xml:space="preserve"><value>“{0}” has no outer contour.</value></data>
+  <data name="NestPartWithoutValidContour" xml:space="preserve"><value>“{0}” has no valid contour.</value></data>
+  <data name="DecompositionHoleNotBridged" xml:space="preserve"><value>A cutout cannot be connected to the outer contour.</value></data>
+</root>

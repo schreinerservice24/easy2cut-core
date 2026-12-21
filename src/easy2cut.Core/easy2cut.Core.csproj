@@ -1,0 +1,33 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <!-- netstandard2.0: usable from .NET Framework 4.6.1+ and any current .NET (also from VB.NET) -->
+    <TargetFramework>netstandard2.0</TargetFramework>
+    <RootNamespace>easy2cut</RootNamespace>
+    <AssemblyName>easy2cut.Core</AssemblyName>
+    <GenerateDocumentationFile>true</GenerateDocumentationFile>
+    <NoWarn>$(NoWarn);CS1591</NoWarn>
+
+    <PackageId>easy2cut.Core</PackageId>
+    <Description>Cutting optimization for rectangular parts on panels (2D cutting stock with guillotine cuts): strip cutting with 2 or 3 stages or free guillotine layouts, kerf, trim, grain direction, defects, remnants and cut sequence. No dependencies.</Description>
+  </PropertyGroup>
+
+  <!--
+    User-facing messages: English in Messages.resx, German in Messages.de.resx (satellite assembly, shipped in the package).
+    MSBuild generates the strongly typed class easy2cut.Resources.Messages (internal) on every build, also outside Visual Studio.
+  -->
+  <ItemGroup>
+    <EmbeddedResource Update="Resources\Messages.resx">
+      <StronglyTypedLanguage>CSharp</StronglyTypedLanguage>
+      <StronglyTypedNamespace>easy2cut.Resources</StronglyTypedNamespace>
+      <StronglyTypedClassName>Messages</StronglyTypedClassName>
+      <StronglyTypedFileName>$(IntermediateOutputPath)Messages.Designer.cs</StronglyTypedFileName>
+    </EmbeddedResource>
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Include="..\..\README.md" Pack="true" PackagePath="\" Visible="false" />
+    <InternalsVisibleTo Include="easy2cut.Core.Tests" />
+  </ItemGroup>
+
+</Project>
